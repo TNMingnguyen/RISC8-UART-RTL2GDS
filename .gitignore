@@ -1,0 +1,10 @@
+# build output
+runs/
+lib/
+sim/*.vcd
+sim/*.out
+sim/gate_flat.v
+scripts/asm8
+scripts/signoff_summary
+*.vvp
+*~
