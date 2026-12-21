@@ -1,5 +1,7 @@
 # RISC8 CPU + UART — RTL to GDSII (Sky130)
 
+Author: Than Nguyen Minh Nguyen
+
 A small 8-bit CPU with a UART, written in Verilog and taken from RTL all the way to a GDSII layout with open-source tools on the SkyWater 130 nm PDK.
 
 ## Block diagram

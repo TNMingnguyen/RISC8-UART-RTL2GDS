@@ -25,4 +25,4 @@ summary: scripts/signoff_summary
 	./scripts/signoff_summary
 
 clean:
-	rm -rf sim results reports scripts/signoff_summary
+	rm -f sim/*.vcd sim/*.out sim/gate_flat.v scripts/signoff_summary scripts/asm8
